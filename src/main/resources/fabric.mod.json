@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "mod",
+	"version": "${version}",
+	"name": "mod",
+	"description": "idk",
+	"authors": [
+		"Crazy10-61"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/mod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.code.Mod"
+		],
+		"client": [
+			"com.code.ModClient"
+		],
+		"fabric-datagen": [
+			"com.code.ModDataGenerator"
+		]
+	},
+	"mixins": [
+		"mod.mixins.json",
+		{
+			"config": "mod.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
