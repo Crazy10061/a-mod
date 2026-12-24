@@ -12,23 +12,23 @@
 		"sources": "https://github.com/FabricMC/fabric-example-mod"
 	},
 	"license": "CC0-1.0",
-	"icon": "assets/mod/icon.png",
+	"icon": "assets/amod/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"com.code.Mod"
+			"com.code.aMod"
 		],
 		"client": [
-			"com.code.ModClient"
+			"com.code.aModClient"
 		],
 		"fabric-datagen": [
-			"com.code.ModDataGenerator"
+			"com.code.aModDataGenerator"
 		]
 	},
 	"mixins": [
-		"mod.mixins.json",
+      "amod.mixins.json",
 		{
-			"config": "mod.client.mixins.json",
+			"config": "amod.client.mixins.json",
 			"environment": "client"
 		}
 	],

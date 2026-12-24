@@ -7,8 +7,8 @@ import net.minecraft.resources.Identifier;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
-public class Mod implements ModInitializer {
-	public static final String MOD_ID = "mod";
+public class aMod implements ModInitializer {
+	public static final String MOD_ID = "amod";
 
 	// This logger is used to write text to the console and the log file.
 	// It is considered best practice to use your mod id as the logger's name.
