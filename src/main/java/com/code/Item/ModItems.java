@@ -1,6 +1,7 @@
 package com.code.Item;
 
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
+import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTabOutput;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceKey;
@@ -21,6 +22,26 @@ public class ModItems {
             Item::new,
             new Item.Properties()
     );
+    public static final Item ITEM3 = register(
+            ModItemIds.ITEM3,
+            Item::new,
+            new Item.Properties()
+    );
+    public static final Item ITEM4 = register(
+            ModItemIds.ITEM4,
+            Item::new,
+            new Item.Properties()
+    );
+    public static final Item DOOHICKEY = register(
+            ModItemIds.DOOHICKEY,
+            Item::new,
+            new Item.Properties()
+    );
+    public static final Item WHATCHAMACALLIT = register(
+            ModItemIds.WHATCHAMACALLIT,
+            Item::new,
+            new Item.Properties()
+    );
     public static Item register(ResourceKey<Item> itemKey, Function<Item.Properties, Item> itemFactory, Item.Properties settings) {
         // Create the item instance.
         Item item = itemFactory.apply(settings.setId(itemKey));
@@ -38,6 +59,14 @@ public class ModItems {
                 .register((creativeTab) -> creativeTab.accept(ModItems.ITEM1));
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.INGREDIENTS)
                 .register((creativeTab) -> creativeTab.accept(ModItems.ITEM2));
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.INGREDIENTS)
+                .register((creativeTab) -> creativeTab.accept(ModItems.ITEM3));
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.INGREDIENTS)
+                .register((creativeTab) -> creativeTab.accept(ModItems.ITEM4));
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.INGREDIENTS)
+                .register((creativeTab) -> creativeTab.accept(ModItems.DOOHICKEY));
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FOOD_AND_DRINKS)
+                .register((creativeTab) -> creativeTab.accept(ModItems.WHATCHAMACALLIT));
     }
 
 }

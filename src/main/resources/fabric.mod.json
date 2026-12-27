@@ -1,15 +1,14 @@
 {
 	"schemaVersion": 1,
-	"id": "mod",
+	"id": "amod",
 	"version": "${version}",
 	"name": "mod",
-	"description": "idk",
+	"description": "Not quite sure, it adds things that nobody needed but some asked for.",
 	"authors": [
-		"Crazy10-61"
+		"Crazy10061"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://crazy10061.dev/"
 	},
 	"license": "CC0-1.0",
 	"icon": "assets/amod/icon.png",
