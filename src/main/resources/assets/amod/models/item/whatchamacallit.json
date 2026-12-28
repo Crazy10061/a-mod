@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "amod:item/whatchamacallit"
+    "layer0": "amod:item/whatchamacallit",
+    "particle": "amod:item/chocolate"
   }
 }
