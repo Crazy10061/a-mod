@@ -1,13 +1,14 @@
 package com.code.Item;
 
+import com.code.food.ModFoods;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
-import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTabOutput;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
-import com.code.Item.ModItemIds;
+
+
 import java.util.function.Function;
 
 public class ModItems {
@@ -40,7 +41,7 @@ public class ModItems {
     public static final Item WHATCHAMACALLIT = register(
             ModItemIds.WHATCHAMACALLIT,
             Item::new,
-            new Item.Properties()
+            new Item.Properties().food(ModFoods.WHATCHAMACALLIT, ModFoods.WHATCHAMACALLIT_CONSUMABLE_COMPONENT)
     );
     public static Item register(ResourceKey<Item> itemKey, Function<Item.Properties, Item> itemFactory, Item.Properties settings) {
         // Create the item instance.
