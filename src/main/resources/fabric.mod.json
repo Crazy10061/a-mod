@@ -10,7 +10,7 @@
 	"contact": {
 		"homepage": "https://crazy10061.dev/"
 	},
-	"license": "CC BY-NC 4.0",
+	"license": "MIT",
 	"icon": "assets/amod/icon.png",
 	"environment": "*",
 	"entrypoints": {
