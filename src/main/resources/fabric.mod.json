@@ -25,11 +25,7 @@
 		]
 	},
 	"mixins": [
-      "amod.mixins.json",
-		{
-			"config": "amod.client.mixins.json",
-			"environment": "client"
-		}
+      "amod.mixins.json"
 	],
 	"depends": {
 		"fabricloader": ">=0.20.1",
